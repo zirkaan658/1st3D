@@ -8,7 +8,7 @@
   </head>
   <body style="margin:0; padding:0;">
     <model-viewer
-      src="soft_drink"
+      src="soft_drink.glb"
       ar
       ar-modes="scene-viewer webxr quick-look"
       camera-controls
